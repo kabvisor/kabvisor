@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kabvisor.com/sitemap.xml
+Sitemap: https://kabvisor.github.io/kabvisor/sitemap.xml

@@ -1,7 +1,7 @@
 {
  "name": "Kabvisor — Strategy & Market Entry",
  "short_name": "Kabvisor",
- "start_url": "/",
+ "start_url": "./",
  "display": "browser",
  "background_color": "#ffffff",
  "theme_color": "#0B2A5B",
