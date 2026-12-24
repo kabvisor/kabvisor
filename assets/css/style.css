@@ -123,5 +123,3 @@ section{padding:clamp(3.8rem,8vw,6.5rem) 0}.alt{background:var(--bg2a)}.sh{max-w
 @media(max-width:940px){.hk{display:none}.gl{height:62vh}}
 @media(prefers-reduced-motion:reduce){.hk{transform:none}}
 .ml{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:2px}.ml:hover{color:var(--glow)}
-
-.kx{padding:3.5rem 1.25rem;border-top:1px solid rgba(128,128,128,.25)}.kx-in{max-width:46rem;margin:0 auto}.kx-form{display:grid;gap:.9rem}.kx-form label{display:grid;gap:.3rem}.kx-form input,.kx-form textarea{font:inherit;color:inherit;background:transparent;border:1px solid rgba(128,128,128,.6);border-radius:6px;padding:.6rem;width:100%;box-sizing:border-box}.kx-form .kx-check{display:flex;gap:.5rem;align-items:flex-start}.kx-form .kx-check input{width:auto}.kx-form button{font:inherit;font-weight:600;background:#D7263D;color:#fff;border:0;border-radius:6px;padding:.7rem 1.2rem;justify-self:start;cursor:pointer}
